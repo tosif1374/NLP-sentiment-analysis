@@ -1,0 +1,4 @@
+,model,accuracy,precision,recall,f1,roc_auc
+MultinomialNB,MultinomialNB (alpha=1.0),1.0,1.0,1.0,1.0,1.0
+ComplementNB,ComplementNB (alpha=1.0),1.0,1.0,1.0,1.0,1.0
+LinearSVC,LinearSVC,1.0,1.0,1.0,1.0,1.0

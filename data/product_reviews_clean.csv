@@ -1,0 +1,605 @@
+review_id,product_category,review_text,rating,sentiment,clean_text,label
+1,Beauty & Personal Care,I am very happy with this purchase. The face cream is durable and easy to use.,5,Positive,happy purchase face cream durable easy use,1
+2,Toys & Games,"My family loves this desk lamp. It is sturdy, reliable, and stylish.",4,Positive,family love desk lamp sturdy reliable stylish,1
+3,Office Supplies,"Not the cheapest earbuds out there, but the quality justifies the price.",4,Positive,not cheap earbuds quality justifies price,1
+4,Books,Great value for money. The desk lamp arrived on time and works as described.,4,Positive,great value money desk lamp arrive time work describe,1
+5,Electronics,"The office chair works, technically, but the experience overall left a lot to be desired.",1,Negative,office chair work technically experience overall left lot desire,0
+6,Electronics,Horrible experience. The charger cable was not as described and support was rude.,2,Negative,horrible experience charger cable not describe support rude,0
+7,Toys & Games,I am not happy with this wireless mouse. It is not worth the price.,1,Negative,not happy wireless mouse not worth price,0
+8,Mobile Accessories,I am not happy with this novel. It is not worth the price.,1,Negative,not happy novel not worth price,0
+9,Home & Kitchen,"The face cream is comfortable, well made, and worth every rupee.",5,Positive,face cream comfortable well make worth every rupee,1
+10,Pet Supplies,The earbuds arrived damaged and the return process was a nightmare. <br> Not worth it.,2,Negative,earbuds arrive damaged return process nightmare not worth,0
+11,Books,Great value for money. The running shoes arrived on time and works as described....,5,Positive,great value money run shoe arrive time work describe,1
+12,Mobile Accessories,Impressive performance for the price. Would definitely buy this t-shirt again.,4,Positive,impressive performance price would definitely buy shirt,1
+13,Mobile Accessories,I regret buying this novel. It is not durable and not comfortable.,1,Negative,regret buying novel not durable not comfortable,0
+14,Mobile Accessories,Honestly surprised by how well this yoga mat holds up. No complaints after a month.,5,Positive,honestly surprise well yoga mat hold no complaint month,1
+15,Mobile Accessories,Honestly surprised by how well this water bottle holds up. No complaints after a month. :(,5,Positive,honestly surprise well water bottle hold no complaint month,1
+16,Clothing,"I really tried to make this wireless mouse work for me, sadly it just kept giving issues.",2,Negative,really tried make wireless mouse work sadly keep give issue,0
+17,Pet Supplies,The running shoes looks nice on the shelf but honestly it barely works.!!!,1,Negative,run shoe look nice shelf honestly barely work,0
+18,Beauty & Personal Care,Works perfectly and looks great. Very satisfied with this laptop stand.,5,Positive,work perfectly look great satisfied laptop stand,1
+19,Books,The water bottle arrived damaged and the return process was a nightmare. <br> Not worth it.,1,Negative,water bottle arrive damaged return process nightmare not worth,0
+20,Mobile Accessories,"This is not bad at all, it is genuinely one of the best board games I've used.  ",5,Positive,not bad genuinely one best board game 've use,1
+21,Books,"I wanted to like this wireless mouse, the design is decent, but performance is disappointing.",2,Negative,want like wireless mouse design decent performance disappointing,0
+22,Electronics,"A bit basic looking, but the blender performs better than pricier alternatives I've tried.",4,Positive,bit basic look blender performs well pricier alternative 've try,1
+23,Sports & Outdoors,"Looks premium, feels cheap. The running shoes just didn't hold up the way I hoped.",2,Negative,look premium feel cheap running shoe n't hold way hop,0
+24,Toys & Games,Five stars! This backpack is fantastic and exactly what I needed.,5,Positive,five star backpack fantastic exactly need,1
+25,Office Supplies,Very disappointed. The charger cable arrived broken and customer service was unhelpful.,2,Negative,disappointed charger cable arrive broken customer service unhelpful,0
+26,Beauty & Personal Care,Honestly surprised by how well this frying pan holds up. No complaints after a month.,5,Positive,honestly surprise well fry pan hold no complaint month,1
+27,Mobile Accessories,Avoid this bluetooth speaker. It is overpriced and underperforms badly.,2,Negative,avoid bluetooth speaker overprice underperforms badly,0
+28,Mobile Accessories,"Okay so I wasn't sure about this backpack at first, but it grew on me. Works fine.",5,Positive,okay n't sure backpack first grow work fine,1
+29,Office Supplies,Extremely disappointed with the build quality of this desk lamp.,2,Negative,extremely disappointed build quality desk lamp,0
+30,Office Supplies,Fast delivery and the blender was exactly as pictured. Couldn't be happier.,5,Positive,fast delivery blender exactly picture could n't happier,1
+31,Sports & Outdoors,"Looks premium, feels cheap. The water bottle just didn't hold up the way I hoped.",1,Negative,look premium feel cheap water bottle n't hold way hop,0
+32,Sports & Outdoors,"The earbuds is comfortable, well made, and worth every rupee.",5,Positive,earbuds comfortable well make worth every rupee,1
+33,Pet Supplies,This running shoes exceeded my expectations. The build quality is excellent and it works perfectly.,5,Positive,run shoe exceed expectation build quality excellent work perfectly,1
+34,Mobile Accessories,It's decent. Does what it says and the face cream hasn't given me any trouble so far.,5,Positive,'s decent say face cream n't give trouble far,1
+35,Office Supplies,I regret buying this backpack. It is not durable and not comfortable.,1,Negative,regret buying backpack not durable not comfortable,0
+36,Electronics,I am not happy with this desk lamp. It is not worth the price.,2,Negative,not happy desk lamp not worth price,0
+37,Clothing,I regret buying this t-shirt. It is not durable and not comfortable.,2,Negative,regret buying shirt not durable not comfortable,0
+39,Sports & Outdoors,"Expected more for this price honestly, the wireless mouse feels like a downgrade from older models.",2,Negative,expect price honestly wireless mouse feel like downgrade older model,0
+40,Toys & Games,"I wanted to like this notebook, the design is decent, but performance is disappointing.",1,Negative,want like notebook design decent performance disappointing,0
+41,Beauty & Personal Care,I regret buying this board game. It is not durable and not comfortable.,2,Negative,regret buying board game not durable not comfortable,0
+42,Toys & Games,I am not happy with this backpack. It is not worth the price.,2,Negative,not happy backpack not worth price,0
+43,Mobile Accessories,"Started out fine, the face cream just slowly got worse and now it's basically useless.",1,Negative,start fine face cream slowly get bad 's basically useless,0
+44,Electronics,"Excellent packaging, excellent novel, excellent experience overall!!!",4,Positive,excellent packaging excellent novel excellent experience overall,1
+45,Office Supplies,Customer support was polite enough but the phone case itself is just not good.,2,Negative,customer support polite enough phone case not good,0
+46,Sports & Outdoors,"I really tried to make this phone case work for me, sadly it just kept giving issues.",1,Negative,really tried make phone case work sadly keep give issue,0
+47,Office Supplies,"The earbuds works, technically, but the experience overall left a lot to be desired.",1,Negative,earbuds work technically experience overall left lot desire,0
+48,Electronics,Waste of money. This frying pan does not work as advertised.,1,Negative,waste money fry pan not work advertised,0
+49,Clothing,Works perfectly and looks great. Very satisfied with this water bottle.,5,Positive,work perfectly look great satisfied water bottle,1
+50,Toys & Games,The t-shirt arrived damaged and the return process was a nightmare. <br> Not worth it.,1,Negative,shirt arrive damaged return process nightmare not worth,0
+51,Clothing,"It's not the worst bluetooth speaker I've owned, but I still wouldn't buy it again.",2,Negative,'s not bad bluetooth speaker 've own still would n't buy,0
+52,Books,"Started out fine, the office chair just slowly got worse and now it's basically useless.",1,Negative,start fine office chair slowly get bad 's basically useless,0
+53,Books,"Excellent packaging, excellent blender, excellent experience overall!!!",5,Positive,excellent packaging excellent blender excellent experience overall,1
+54,Sports & Outdoors,Avoid this notebook. It is overpriced and underperforms badly.,1,Negative,avoid notebook overprice underperforms badly,0
+55,Pet Supplies,"Started out fine, the desk lamp just slowly got worse and now it's basically useless.",1,Negative,start fine desk lamp slowly get bad 's basically useless,0
+56,Clothing,Honestly surprised by how well this charger cable holds up. No complaints after a month.,5,Positive,honestly surprise well charger cable hold no complaint month,1
+57,Electronics,"This bluetooth speaker is not great, it malfunctioned on the very first use.",1,Negative,bluetooth speaker not great malfunction first use,0
+58,Pet Supplies,Not good at all. The board game feels cheap and flimsy.,1,Negative,not good board game feel cheap flimsy,0
+59,Clothing,"Good packaging and quick delivery, too bad the t-shirt itself stopped working in days.",1,Negative,good packaging quick delivery bad shirt stop work day,0
+60,Beauty & Personal Care,"The laptop stand is comfortable, well made, and worth every rupee.",5,Positive,laptop stand comfortable well make worth every rupee,1
+61,Books,"This dog leash is not great, it malfunctioned on the very first use.",1,Negative,dog leash not great malfunction first use,0
+62,Mobile Accessories,Works perfectly and looks great. Very satisfied with this frying pan.  ,4,Positive,work perfectly look great satisfied frying pan,1
+63,Beauty & Personal Care,The water bottle looks nice on the shelf but honestly it barely works.,1,Negative,water bottle look nice shelf honestly barely work,0
+64,Pet Supplies,Great value for money. The earbuds arrived on time and works as described.,5,Positive,great value money earbuds arrived time work describe,1
+65,Clothing,"Setup was a little confusing at first, however the notebook works great once configured.",4,Positive,setup little confuse first however notebook work great configure,1
+66,Home & Kitchen,"The frying pan is fine for everyday use, nothing fancy but it gets the job done reliably.",5,Positive,fry pan fine everyday use nothing fancy get job do reliably,1
+67,Beauty & Personal Care,I am very happy with this purchase. The water bottle is durable and easy to use.,5,Positive,happy purchase water bottle durable easy use,1
+68,Pet Supplies,"The running shoes works, technically, but the experience overall left a lot to be desired.",2,Negative,run shoe work technically experience overall left lot desire,0
+69,Office Supplies,"My family loves this board game. It is sturdy, reliable, and stylish.",5,Positive,family love board game sturdy reliable stylish,1
+70,Home & Kitchen,Impressive performance for the price. Would definitely buy this running shoes again.,5,Positive,impressive performance price would definitely buy run shoe,1
+71,Sports & Outdoors,"This water bottle is not great, it malfunctioned on the very first use.",2,Negative,water bottle not great malfunction first use,0
+72,Electronics,"My family loves this dog leash. It is sturdy, reliable, and stylish.",5,Positive,family love dog leash sturdy reliable stylish,1
+73,Clothing,Awful. The desk lamp is nowhere near as good as advertised. TERRIBLE!!!,1,Negative,awful desk lamp nowhere near good advertise terrible,0
+74,Sports & Outdoors,I regret buying this board game. It is not durable and not comfortable.  ,1,Negative,regret buying board game not durable not comfortable,0
+75,Toys & Games,Awful. The office chair is nowhere near as good as advertised. TERRIBLE!!!,2,Negative,awful office chair nowhere near good advertise terrible,0
+76,Clothing,Waste of money. This backpack does not work as advertised.,1,Negative,waste money backpack not work advertised,0
+77,Clothing,I had low expectations for this novel but it actually turned out alright.,4,Positive,low expectation novel actually turn alright,1
+79,Home & Kitchen,"Looks premium, feels cheap. The bluetooth speaker just didn't hold up the way I hoped.",1,Negative,look premium feel cheap bluetooth speaker n't hold way hop,0
+80,Toys & Games,Waste of money. This notebook does not work as advertised.,2,Negative,waste money notebook not work advertise,0
+81,Home & Kitchen,Customer support was polite enough but the blender itself is just not good.,2,Negative,customer support polite enough blender not good,0
+82,Beauty & Personal Care,Waste of money. This laptop stand does not work as advertised.,1,Negative,waste money laptop stand not work advertised,0
+83,Office Supplies,Awful. The charger cable is nowhere near as good as advertised. TERRIBLE!!!,1,Negative,awful charger cable nowhere near good advertise terrible,0
+84,Office Supplies,"This backpack is not great, it malfunctioned on the very first use.",1,Negative,backpack not great malfunction first use,0
+85,Beauty & Personal Care,"The earbuds is fine for everyday use, nothing fancy but it gets the job done reliably.",4,Positive,earbuds fine everyday use nothing fancy get job do reliably,1
+86,Mobile Accessories,Packaging could be better but the laptop stand itself is solid and functions as expected.  ,5,Positive,packaging could better laptop stand solid function expect,1
+89,Home & Kitchen,"My family loves this water bottle. It is sturdy, reliable, and stylish.",5,Positive,family love water bottle sturdy reliable stylish,1
+90,Pet Supplies,"I wanted to like this novel, the design is decent, but performance is disappointing.",1,Negative,want like novel design decent performance disappointing,0
+91,Toys & Games,This notebook exceeded my expectations. The build quality is excellent and it works perfectly.,4,Positive,notebook exceed expectation build quality excellent work perfectly,1
+92,Books,Great value for money. The frying pan arrived on time and works as described.,5,Positive,great value money fry pan arrive time work describe,1
+93,Mobile Accessories,Packaging could be better but the face cream itself is solid and functions as expected.,4,Positive,packaging could better face cream solid function expect,1
+94,Electronics,"Not the cheapest water bottle out there, but the quality justifies the price.",4,Positive,not cheap water bottle quality justifies price,1
+95,Pet Supplies,"Looks premium, feels cheap. The office chair just didn't hold up the way I hoped.",1,Negative,look premium feel cheap office chair n't hold way hop,0
+96,Books,Five stars! This wireless mouse is fantastic and exactly what I needed.,5,Positive,five star wireless mouse fantastic exactly need,1
+97,Clothing,Honestly surprised by how well this dog leash holds up. No complaints after a month.,5,Positive,honestly surprise well dog leash hold no complaint month,1
+98,Toys & Games,Poor quality control. The backpack had defects right out of the box.,1,Negative,poor quality control backpack defect right box,0
+99,Pet Supplies,I am very happy with this purchase. The blender is durable and easy to use.,4,Positive,happy purchase blender durable easy use,1
+100,Office Supplies,"Okay so I wasn't sure about this face cream at first, but it grew on me. Works fine.",5,Positive,okay n't sure face cream first grow work fine,1
+102,Office Supplies,Superb quality. The t-shirt feels premium and performs flawlessly.,4,Positive,superb quality shirt feel premium performs flawlessly,1
+103,Books,This t-shirt exceeded my expectations. The build quality is excellent and it works perfectly....,5,Positive,shirt exceed expectation build quality excellent work perfectly,1
+104,Home & Kitchen,Not good at all. The blender feels cheap and flimsy.,1,Negative,not good blender feel cheap flimsy,0
+106,Mobile Accessories,Impressive performance for the price. Would definitely buy this laptop stand again.,5,Positive,impressive performance price would definitely buy laptop stand,1
+107,Toys & Games,"Looks premium, feels cheap. The office chair just didn't hold up the way I hoped.  ",2,Negative,look premium feel cheap office chair n't hold way hop,0
+108,Office Supplies,This notebook is terrible. It stopped working within a week.  ,2,Negative,notebook terrible stop work within week,0
+109,Pet Supplies,"Looks premium, feels cheap. The backpack just didn't hold up the way I hoped.",1,Negative,look premium feel cheap backpack n't hold way hop,0
+110,Home & Kitchen,Great value for money. The face cream arrived on time and works as described.!!!,5,Positive,great value money face cream arrive time work describe,1
+111,Beauty & Personal Care,Best charger cable I have ever bought. Customer service was also amazing.,4,Positive,best charger cable ever buy customer service also amaze,1
+112,Books,The board game took a while to arrive but honestly it was worth the wait.,5,Positive,board game take arrive honestly worth wait,1
+113,Sports & Outdoors,Great value for money. The dog leash arrived on time and works as described.,5,Positive,great value money dog leash arrive time work describe,1
+114,Clothing,"Okay so I wasn't sure about this phone case at first, but it grew on me. Works fine.",5,Positive,okay n't sure phone case first grow work fine,1
+115,Clothing,The earbuds looks nice on the shelf but honestly it barely works.,2,Negative,earbuds look nice shelf honestly barely work,0
+116,Books,The wireless mouse took a while to arrive but honestly it was worth the wait.,4,Positive,wireless mouse take arrive honestly worth wait,1
+117,Clothing,I am very happy with this purchase. The earbuds is durable and easy to use.,4,Positive,happy purchase earbuds durable easy use,1
+118,Electronics,I had low expectations for this bluetooth speaker but it actually turned out alright.,5,Positive,low expectation bluetooth speaker actually turn alright,1
+119,Mobile Accessories,Not good at all. The water bottle feels cheap and flimsy.,2,Negative,not good water bottle feel cheap flimsy,0
+120,Books,Honestly surprised by how well this wireless mouse holds up. No complaints after a month.,5,Positive,honestly surprise well wireless mouse hold no complaint month,1
+121,Home & Kitchen,It's decent. Does what it says and the t-shirt hasn't given me any trouble so far.,4,Positive,'s decent say shirt n't give trouble far,1
+122,Pet Supplies,"This phone case is not great, it malfunctioned on the very first use.",2,Negative,phone case not great malfunction first use,0
+123,Books,"Okay so I wasn't sure about this earbuds at first, but it grew on me. Works fine.",5,Positive,okay n't sure earbuds first grow work fine,1
+124,Clothing,"Setup was a little confusing at first, however the yoga mat works great once configured.",5,Positive,setup little confuse first however yoga mat work great configure,1
+125,Mobile Accessories,"A bit basic looking, but the yoga mat performs better than pricier alternatives I've tried.",4,Positive,bit basic look yoga mat performs well pricier alternative 've try,1
+126,Clothing,Packaging could be better but the t-shirt itself is solid and functions as expected....,4,Positive,packaging could better shirt solid function expect,1
+127,Office Supplies,Poor quality control. The dog leash had defects right out of the box.,1,Negative,poor quality control dog leash defect right box,0
+128,Pet Supplies,Not recommended. The frying pan broke almost immediately.,2,Negative,not recommend frying pan break almost immediately,0
+129,Home & Kitchen,Horrible experience. The backpack was not as described and support was rude.,1,Negative,horrible experience backpack not describe support rude,0
+130,Mobile Accessories,Impressive performance for the price. Would definitely buy this yoga mat again.,5,Positive,impressive performance price would definitely buy yoga mat,1
+132,Mobile Accessories,Extremely disappointed with the build quality of this desk lamp....,2,Negative,extremely disappointed build quality desk lamp,0
+133,Sports & Outdoors,This desk lamp exceeded my expectations. The build quality is excellent and it works perfectly.,5,Positive,desk lamp exceed expectation build quality excellent work perfectly,1
+134,Office Supplies,"Not disappointed in the slightest, this water bottle works wonderfully. <br>",4,Positive,not disappointed slight water bottle work wonderfully,1
+135,Clothing,I had low expectations for this office chair but it actually turned out alright.,5,Positive,low expectation office chair actually turn alright,1
+137,Home & Kitchen,Absolutely love this face cream! Highly recommend to anyone looking for quality.,4,Positive,absolutely love face cream highly recommend anyone look quality,1
+138,Office Supplies,Waste of money. This laptop stand does not work as advertised. :(,1,Negative,waste money laptop stand not work advertised,0
+140,Sports & Outdoors,Packaging could be better but the charger cable itself is solid and functions as expected.,4,Positive,packaging could better charger cable solid function expect,1
+141,Home & Kitchen,Very disappointed. The office chair arrived broken and customer service was unhelpful.,2,Negative,disappointed office chair arrive broken customer service unhelpful,0
+143,Beauty & Personal Care,The blender took a while to arrive but honestly it was worth the wait.,5,Positive,blender take arrive honestly worth wait,1
+144,Pet Supplies,Poor quality control. The bluetooth speaker had defects right out of the box.,2,Negative,poor quality control bluetooth speaker defect right box,0
+145,Books,Not good at all. The frying pan feels cheap and flimsy.,2,Negative,not good fry pan feel cheap flimsy,0
+146,Clothing,The dog leash arrived damaged and the return process was a nightmare. <br> Not worth it.,2,Negative,dog leash arrive damaged return process nightmare not worth,0
+147,Mobile Accessories,"I really tried to make this t-shirt work for me, sadly it just kept giving issues.",1,Negative,really tried make shirt work sadly keep give issue,0
+148,Books,"This yoga mat is not great, it malfunctioned on the very first use.",1,Negative,yoga mat not great malfunction first use,0
+149,Clothing,"Okay so I wasn't sure about this blender at first, but it grew on me. Works fine.",5,Positive,okay n't sure blender first grow work fine,1
+150,Books,Five stars! This charger cable is fantastic and exactly what I needed.,5,Positive,five star charger cable fantastic exactly need,1
+151,Home & Kitchen,I regret buying this bluetooth speaker. It is not durable and not comfortable.,1,Negative,regret buying bluetooth speaker not durable not comfortable,0
+152,Office Supplies,Superb quality. The yoga mat feels premium and performs flawlessly.,4,Positive,superb quality yoga mat feel premium performs flawlessly,1
+153,Sports & Outdoors,"The notebook is fine for everyday use, nothing fancy but it gets the job done reliably.",5,Positive,notebook fine everyday use nothing fancy get job do reliably,1
+155,Mobile Accessories,The notebook stopped functioning after two days. Totally unreliable.  ,1,Negative,notebook stop function two day totally unreliable,0
+156,Office Supplies,It's decent. Does what it says and the laptop stand hasn't given me any trouble so far.,4,Positive,'s decent say laptop stand n't give trouble far,1
+157,Sports & Outdoors,Absolutely love this water bottle! Highly recommend to anyone looking for quality.,5,Positive,absolutely love water bottle highly recommend anyone look quality,1
+158,Mobile Accessories,"I really tried to make this backpack work for me, sadly it just kept giving issues.",2,Negative,really tried make backpack work sadly keep give issue,0
+159,Pet Supplies,This novel exceeded my expectations. The build quality is excellent and it works perfectly.,4,Positive,novel exceed expectation build quality excellent work perfectly,1
+160,Books,I regret buying this notebook. It is not durable and not comfortable.,2,Negative,regret buying notebook not durable not comfortable,0
+162,Office Supplies,Avoid this earbuds. It is overpriced and underperforms badly. <br>,1,Negative,avoid earbuds overprice underperforms badly,0
+163,Mobile Accessories,It's decent. Does what it says and the dog leash hasn't given me any trouble so far.,5,Positive,'s decent say dog leash n't give trouble far,1
+165,Sports & Outdoors,"I wanted to like this running shoes, the design is decent, but performance is disappointing.",2,Negative,want like run shoe design decent performance disappointing,0
+166,Beauty & Personal Care,The phone case arrived damaged and the return process was a nightmare. <br> Not worth it.,1,Negative,phone case arrive damaged return process nightmare not worth,0
+167,Office Supplies,Horrible experience. The bluetooth speaker was not as described and support was rude.,1,Negative,horrible experience bluetooth speaker not describe support rude,0
+168,Clothing,"It's not the worst wireless mouse I've owned, but I still wouldn't buy it again.",2,Negative,'s not bad wireless mouse 've own still would n't buy,0
+169,Electronics,"Not the cheapest charger cable out there, but the quality justifies the price.",5,Positive,not cheap charger cable quality justifies price,1
+170,Home & Kitchen,The earbuds took a while to arrive but honestly it was worth the wait.,5,Positive,earbuds take arrive honestly worth wait,1
+171,Clothing,"This is not bad at all, it is genuinely one of the best dog leashs I've used.",5,Positive,not bad genuinely one best dog leash 've use,1
+172,Sports & Outdoors,"A bit basic looking, but the charger cable performs better than pricier alternatives I've tried.",5,Positive,bit basic look charger cable performs well pricier alternative 've try,1
+173,Beauty & Personal Care,Customer support was polite enough but the charger cable itself is just not good.,1,Negative,customer support polite enough charger cable not good,0
+174,Office Supplies,Five stars! This office chair is fantastic and exactly what I needed.,5,Positive,five star office chair fantastic exactly need,1
+175,Toys & Games,Poor quality control. The yoga mat had defects right out of the box.,1,Negative,poor quality control yoga mat defect right box,0
+176,Office Supplies,Awful. The backpack is nowhere near as good as advertised. TERRIBLE!!!,2,Negative,awful backpack nowhere near good advertise terrible,0
+177,Beauty & Personal Care,"Started out fine, the board game just slowly got worse and now it's basically useless.",2,Negative,start fine board game slowly get bad 's basically useless,0
+178,Toys & Games,The laptop stand looks nice on the shelf but honestly it barely works.,1,Negative,laptop stand look nice shelf honestly barely work,0
+179,Electronics,I had low expectations for this yoga mat but it actually turned out alright.,5,Positive,low expectation yoga mat actually turn alright,1
+180,Beauty & Personal Care,I am very happy with this purchase. The wireless mouse is durable and easy to use.!!!,5,Positive,happy purchase wireless mouse durable easy use,1
+181,Books,"My family loves this charger cable. It is sturdy, reliable, and stylish.",5,Positive,family love charger cable sturdy reliable stylish,1
+182,Electronics,"Not disappointed in the slightest, this frying pan works wonderfully.",4,Positive,not disappointed slight fry pan work wonderfully,1
+183,Office Supplies,"The wireless mouse works, technically, but the experience overall left a lot to be desired.",2,Negative,wireless mouse work technically experience overall left lot desire,0
+184,Beauty & Personal Care,Very disappointed. The running shoes arrived broken and customer service was unhelpful.,2,Negative,disappointed running shoe arrive broken customer service unhelpful,0
+185,Sports & Outdoors,The novel took a while to arrive but honestly it was worth the wait.,5,Positive,novel take arrive honestly worth wait,1
+186,Pet Supplies,Customer support was polite enough but the face cream itself is just not good.,1,Negative,customer support polite enough face cream not good,0
+187,Beauty & Personal Care,This yoga mat exceeded my expectations. The build quality is excellent and it works perfectly.,4,Positive,yoga mat exceed expectation build quality excellent work perfectly,1
+188,Sports & Outdoors,Best earbuds I have ever bought. Customer service was also amazing.,4,Positive,best earbuds ever buy customer service also amaze,1
+189,Clothing,Waste of money. This water bottle does not work as advertised.,2,Negative,waste money water bottle not work advertised,0
+190,Books,It's decent. Does what it says and the office chair hasn't given me any trouble so far.,5,Positive,'s decent say office chair n't give trouble far,1
+191,Books,Extremely disappointed with the build quality of this desk lamp.  ,1,Negative,extremely disappointed build quality desk lamp,0
+192,Sports & Outdoors,Best t-shirt I have ever bought. Customer service was also amazing.,4,Positive,best shirt ever buy customer service also amaze,1
+193,Pet Supplies,I had low expectations for this laptop stand but it actually turned out alright.,4,Positive,low expectation laptop stand actually turn alright,1
+194,Pet Supplies,"I wanted to like this laptop stand, the design is decent, but performance is disappointing.",2,Negative,want like laptop stand design decent performance disappointing,0
+195,Sports & Outdoors,"My family loves this earbuds. It is sturdy, reliable, and stylish.",4,Positive,family love earbuds sturdy reliable stylish,1
+196,Sports & Outdoors,Horrible experience. The water bottle was not as described and support was rude.,1,Negative,horrible experience water bottle not describe support rude,0
+198,Books,Customer support was polite enough but the earbuds itself is just not good.,2,Negative,customer support polite enough earbuds not good,0
+200,Home & Kitchen,Not good at all. The phone case feels cheap and flimsy.,1,Negative,not good phone case feel cheap flimsy,0
+201,Electronics,Fast delivery and the notebook was exactly as pictured. Couldn't be happier.,5,Positive,fast delivery notebook exactly picture could n't happier,1
+202,Toys & Games,Very disappointed. The t-shirt arrived broken and customer service was unhelpful.,2,Negative,disappointed shirt arrive broken customer service unhelpful,0
+203,Books,I regret buying this water bottle. It is not durable and not comfortable.,2,Negative,regret buying water bottle not durable not comfortable,0
+204,Electronics,"Started out fine, the bluetooth speaker just slowly got worse and now it's basically useless.",2,Negative,start fine bluetooth speaker slowly get bad 's basically useless,0
+205,Beauty & Personal Care,"Not disappointed in the slightest, this t-shirt works wonderfully.",5,Positive,not disappointed slight shirt work wonderfully,1
+206,Pet Supplies,Superb quality. The earbuds feels premium and performs flawlessly.,4,Positive,superb quality earbuds feel premium performs flawlessly,1
+208,Mobile Accessories,Packaging could be better but the earbuds itself is solid and functions as expected.,5,Positive,packaging could better earbuds solid function expect,1
+209,Clothing,"Not the cheapest frying pan out there, but the quality justifies the price.",4,Positive,not cheap fry pan quality justifies price,1
+210,Books,"Okay so I wasn't sure about this t-shirt at first, but it grew on me. Works fine.",5,Positive,okay n't sure shirt first grow work fine,1
+212,Books,"The phone case works, technically, but the experience overall left a lot to be desired.",1,Negative,phone case work technically experience overall left lot desire,0
+213,Office Supplies,"A bit basic looking, but the notebook performs better than pricier alternatives I've tried. :(",4,Positive,bit basic look notebook performs well pricier alternative 've try,1
+214,Sports & Outdoors,It's decent. Does what it says and the phone case hasn't given me any trouble so far.,5,Positive,'s decent say phone case n't give trouble far,1
+215,Electronics,Works perfectly and looks great. Very satisfied with this face cream.,4,Positive,work perfectly look great satisfied face cream,1
+216,Toys & Games,"This is not bad at all, it is genuinely one of the best desk lamps I've used.",5,Positive,not bad genuinely one best desk lamp 've use,1
+217,Pet Supplies,Best yoga mat I have ever bought. Customer service was also amazing.,5,Positive,best yoga mat ever buy customer service also amaze,1
+219,Pet Supplies,Absolutely love this board game! Highly recommend to anyone looking for quality.,5,Positive,absolutely love board game highly recommend anyone look quality,1
+220,Home & Kitchen,"The desk lamp is comfortable, well made, and worth every rupee.",5,Positive,desk lamp comfortable well make worth every rupee,1
+222,Beauty & Personal Care,The dog leash took a while to arrive but honestly it was worth the wait.,5,Positive,dog leash take arrive honestly worth wait,1
+223,Toys & Games,"I really tried to make this desk lamp work for me, sadly it just kept giving issues.",1,Negative,really tried make desk lamp work sadly keep give issue,0
+224,Pet Supplies,"Expected more for this price honestly, the water bottle feels like a downgrade from older models.",1,Negative,expect price honestly water bottle feel like downgrade older model,0
+225,Toys & Games,"This running shoes is not great, it malfunctioned on the very first use.",2,Negative,run shoe not great malfunction first use,0
+226,Office Supplies,Great value for money. The running shoes arrived on time and works as described.,4,Positive,great value money run shoe arrive time work describe,1
+227,Pet Supplies,I had low expectations for this earbuds but it actually turned out alright.,5,Positive,low expectation earbuds actually turn alright,1
+228,Electronics,Impressive performance for the price. Would definitely buy this desk lamp again.,4,Positive,impressive performance price would definitely buy desk lamp,1
+229,Office Supplies,"This blender is not great, it malfunctioned on the very first use.",1,Negative,blender not great malfunction first use,0
+230,Beauty & Personal Care,Extremely disappointed with the build quality of this t-shirt.,2,Negative,extremely disappointed build quality shirt,0
+231,Home & Kitchen,"Not the cheapest yoga mat out there, but the quality justifies the price. :(",4,Positive,not cheap yoga mat quality justifies price,1
+232,Mobile Accessories,Superb quality. The novel feels premium and performs flawlessly.,4,Positive,superb quality novel feel premium performs flawlessly,1
+233,Sports & Outdoors,"Okay so I wasn't sure about this novel at first, but it grew on me. Works fine.",5,Positive,okay n't sure novel first grow work fine,1
+234,Home & Kitchen,The yoga mat stopped functioning after two days. Totally unreliable.,1,Negative,yoga mat stop function two day totally unreliable,0
+235,Beauty & Personal Care,Best water bottle I have ever bought. Customer service was also amazing....,5,Positive,best water bottle ever buy customer service also amaze,1
+236,Books,"Good packaging and quick delivery, too bad the backpack itself stopped working in days.",1,Negative,good packaging quick delivery bad backpack stop work day,0
+237,Clothing,This frying pan is terrible. It stopped working within a week.,1,Negative,fry pan terrible stop work within week,0
+238,Home & Kitchen,"Expected more for this price honestly, the backpack feels like a downgrade from older models. <br>",1,Negative,expect price honestly backpack feel like downgrade older model,0
+240,Sports & Outdoors,"My family loves this running shoes. It is sturdy, reliable, and stylish.",5,Positive,family love run shoe sturdy reliable stylish,1
+243,Clothing,"It's not the worst desk lamp I've owned, but I still wouldn't buy it again....",1,Negative,'s not bad desk lamp 've own still would n't buy,0
+244,Office Supplies,"Good packaging and quick delivery, too bad the dog leash itself stopped working in days.",1,Negative,good packaging quick delivery bad dog leash stop work day,0
+245,Home & Kitchen,I regret buying this phone case. It is not durable and not comfortable.,2,Negative,regret buying phone case not durable not comfortable,0
+246,Toys & Games,"The face cream works, technically, but the experience overall left a lot to be desired.",2,Negative,face cream work technically experience overall left lot desire,0
+247,Pet Supplies,"Not the cheapest office chair out there, but the quality justifies the price....",5,Positive,not cheap office chair quality justifies price,1
+248,Clothing,"Not disappointed in the slightest, this water bottle works wonderfully.",5,Positive,not disappointed slight water bottle work wonderfully,1
+249,Electronics,Works perfectly and looks great. Very satisfied with this t-shirt.,4,Positive,work perfectly look great satisfied shirt,1
+250,Office Supplies,"It's not the worst face cream I've owned, but I still wouldn't buy it again.",1,Negative,'s not bad face cream 've own still would n't buy,0
+252,Mobile Accessories,Avoid this office chair. It is overpriced and underperforms badly.,1,Negative,avoid office chair overprice underperforms badly,0
+253,Sports & Outdoors,Works perfectly and looks great. Very satisfied with this earbuds.,5,Positive,work perfectly look great satisfied earbuds,1
+254,Sports & Outdoors,I am not happy with this board game. It is not worth the price.,1,Negative,not happy board game not worth price,0
+255,Home & Kitchen,"Started out fine, the yoga mat just slowly got worse and now it's basically useless.",1,Negative,start fine yoga mat slowly get bad 's basically useless,0
+256,Mobile Accessories,I had low expectations for this t-shirt but it actually turned out alright.,5,Positive,low expectation shirt actually turn alright,1
+258,Office Supplies,Not good at all. The frying pan feels cheap and flimsy. :(,1,Negative,not good fry pan feel cheap flimsy,0
+259,Toys & Games,"I wanted to like this dog leash, the design is decent, but performance is disappointing. :(",2,Negative,want like dog leash design decent performance disappointing,0
+260,Toys & Games,Absolutely love this running shoes! Highly recommend to anyone looking for quality.,5,Positive,absolutely love run shoe highly recommend anyone look quality,1
+261,Clothing,Awful. The water bottle is nowhere near as good as advertised. TERRIBLE!!!,1,Negative,awful water bottle nowhere near good advertise terrible,0
+262,Sports & Outdoors,The running shoes arrived damaged and the return process was a nightmare. <br> Not worth it.,1,Negative,run shoe arrive damaged return process nightmare not worth,0
+263,Sports & Outdoors,"Excellent packaging, excellent notebook, excellent experience overall!!!",4,Positive,excellent packaging excellent notebook excellent experience overall,1
+266,Electronics,Awful. The frying pan is nowhere near as good as advertised. TERRIBLE!!!...,2,Negative,awful fry pan nowhere near good advertise terrible,0
+267,Books,Not good at all. The earbuds feels cheap and flimsy.,1,Negative,not good earbuds feel cheap flimsy,0
+269,Pet Supplies,I regret buying this charger cable. It is not durable and not comfortable. <br>,1,Negative,regret buying charger cable not durable not comfortable,0
+270,Office Supplies,Works perfectly and looks great. Very satisfied with this dog leash.,5,Positive,work perfectly look great satisfied dog leash,1
+272,Pet Supplies,This phone case is terrible. It stopped working within a week.,2,Negative,phone case terrible stop work within week,0
+273,Books,"Setup was a little confusing at first, however the t-shirt works great once configured.",4,Positive,setup little confuse first however shirt work great configure,1
+274,Toys & Games,"The office chair is fine for everyday use, nothing fancy but it gets the job done reliably.",4,Positive,office chair fine everyday use nothing fancy get job do reliably,1
+275,Pet Supplies,"Setup was a little confusing at first, however the wireless mouse works great once configured.",5,Positive,setup little confuse first however wireless mouse work great configure,1
+278,Electronics,"Good packaging and quick delivery, too bad the laptop stand itself stopped working in days.",1,Negative,good packaging quick delivery bad laptop stand stop work day,0
+279,Toys & Games,"Setup was a little confusing at first, however the phone case works great once configured.",5,Positive,setup little confuse first however phone case work great configure,1
+281,Books,Fast delivery and the t-shirt was exactly as pictured. Couldn't be happier....,4,Positive,fast delivery shirt exactly picture could n't happier,1
+283,Toys & Games,Waste of money. This office chair does not work as advertised.,2,Negative,waste money office chair not work advertised,0
+284,Beauty & Personal Care,Absolutely love this desk lamp! Highly recommend to anyone looking for quality.,5,Positive,absolutely love desk lamp highly recommend anyone look quality,1
+285,Mobile Accessories,Customer support was polite enough but the wireless mouse itself is just not good.,1,Negative,customer support polite enough wireless mouse not good,0
+286,Clothing,"My family loves this bluetooth speaker. It is sturdy, reliable, and stylish.",5,Positive,family love bluetooth speaker sturdy reliable stylish,1
+287,Beauty & Personal Care,I am not happy with this dog leash. It is not worth the price.,2,Negative,not happy dog leash not worth price,0
+288,Pet Supplies,I am very happy with this purchase. The desk lamp is durable and easy to use.,5,Positive,happy purchase desk lamp durable easy use,1
+290,Home & Kitchen,Superb quality. The charger cable feels premium and performs flawlessly.,5,Positive,superb quality charger cable feel premium performs flawlessly,1
+291,Electronics,"Setup was a little confusing at first, however the water bottle works great once configured.",5,Positive,setup little confuse first however water bottle work great configure,1
+292,Sports & Outdoors,The phone case stopped functioning after two days. Totally unreliable. :(,1,Negative,phone case stop function two day totally unreliable,0
+294,Pet Supplies,Works perfectly and looks great. Very satisfied with this novel.,4,Positive,work perfectly look great satisfied novel,1
+296,Pet Supplies,Awful. The frying pan is nowhere near as good as advertised. TERRIBLE!!!,2,Negative,awful fry pan nowhere near good advertise terrible,0
+297,Sports & Outdoors,Works perfectly and looks great. Very satisfied with this backpack.,5,Positive,work perfectly look great satisfied backpack,1
+298,Mobile Accessories,Waste of money. This dog leash does not work as advertised.,1,Negative,waste money dog leash not work advertised,0
+299,Pet Supplies,Great value for money. The office chair arrived on time and works as described.,5,Positive,great value money office chair arrive time work describe,1
+300,Office Supplies,Superb quality. The dog leash feels premium and performs flawlessly.,5,Positive,superb quality dog leash feel premium performs flawlessly,1
+301,Pet Supplies,Packaging could be better but the board game itself is solid and functions as expected.,5,Positive,packaging could better board game solid function expect,1
+302,Toys & Games,The wireless mouse arrived damaged and the return process was a nightmare. <br> Not worth it.,2,Negative,wireless mouse arrive damaged return process nightmare not worth,0
+303,Home & Kitchen,"Started out fine, the notebook just slowly got worse and now it's basically useless.",2,Negative,start fine notebook slowly get bad 's basically useless,0
+304,Office Supplies,This charger cable exceeded my expectations. The build quality is excellent and it works perfectly.,5,Positive,charger cable exceed expectation build quality excellent work perfectly,1
+305,Toys & Games,"Setup was a little confusing at first, however the blender works great once configured.",5,Positive,setup little confuse first however blender work great configure,1
+306,Clothing,"Expected more for this price honestly, the board game feels like a downgrade from older models.  ",2,Negative,expect price honestly board game feel like downgrade older model,0
+307,Electronics,"The backpack works, technically, but the experience overall left a lot to be desired.",2,Negative,backpack work technically experience overall left lot desire,0
+309,Home & Kitchen,Best novel I have ever bought. Customer service was also amazing. :(,5,Positive,best novel ever buy customer service also amaze,1
+310,Pet Supplies,The blender arrived damaged and the return process was a nightmare. <br> Not worth it.,1,Negative,blender arrive damaged return process nightmare not worth,0
+312,Pet Supplies,"Okay so I wasn't sure about this office chair at first, but it grew on me. Works fine.",5,Positive,okay n't sure office chair first grow work fine,1
+313,Mobile Accessories,I am very happy with this purchase. The phone case is durable and easy to use.,5,Positive,happy purchase phone case durable easy use,1
+314,Sports & Outdoors,The charger cable looks nice on the shelf but honestly it barely works. <br>,1,Negative,charger cable look nice shelf honestly barely work,0
+316,Clothing,"Expected more for this price honestly, the charger cable feels like a downgrade from older models.",1,Negative,expect price honestly charger cable feel like downgrade older model,0
+317,Books,This frying pan exceeded my expectations. The build quality is excellent and it works perfectly.,5,Positive,fry pan exceed expectation build quality excellent work perfectly,1
+318,Clothing,The blender looks nice on the shelf but honestly it barely works.,1,Negative,blender look nice shelf honestly barely work,0
+319,Toys & Games,Not good at all. The running shoes feels cheap and flimsy.,1,Negative,not good running shoe feel cheap flimsy,0
+320,Mobile Accessories,"Setup was a little confusing at first, however the water bottle works great once configured.  ",5,Positive,setup little confuse first however water bottle work great configure,1
+322,Home & Kitchen,"Okay so I wasn't sure about this notebook at first, but it grew on me. Works fine.",4,Positive,okay n't sure notebook first grow work fine,1
+324,Books,"The running shoes is fine for everyday use, nothing fancy but it gets the job done reliably.",4,Positive,run shoe fine everyday use nothing fancy get job do reliably,1
+325,Pet Supplies,"Not the cheapest office chair out there, but the quality justifies the price.",5,Positive,not cheap office chair quality justifies price,1
+326,Toys & Games,Very disappointed. The backpack arrived broken and customer service was unhelpful.,2,Negative,disappointed backpack arrive broken customer service unhelpful,0
+327,Pet Supplies,"Not disappointed in the slightest, this dog leash works wonderfully.",4,Positive,not disappointed slight dog leash work wonderfully,1
+328,Office Supplies,Best phone case I have ever bought. Customer service was also amazing.,5,Positive,best phone case ever buy customer service also amaze,1
+329,Beauty & Personal Care,"Not disappointed in the slightest, this laptop stand works wonderfully.",5,Positive,not disappointed slight laptop stand work wonderfully,1
+330,Books,Very disappointed. The desk lamp arrived broken and customer service was unhelpful.,2,Negative,disappointed desk lamp arrive broken customer service unhelpful,0
+331,Beauty & Personal Care,Not good at all. The laptop stand feels cheap and flimsy.,1,Negative,not good laptop stand feel cheap flimsy,0
+333,Electronics,Five stars! This notebook is fantastic and exactly what I needed.,5,Positive,five star notebook fantastic exactly need,1
+336,Sports & Outdoors,The frying pan looks nice on the shelf but honestly it barely works.,1,Negative,fry pan look nice shelf honestly barely work,0
+339,Home & Kitchen,Works perfectly and looks great. Very satisfied with this board game.,4,Positive,work perfectly look great satisfied board game,1
+340,Office Supplies,Not recommended. The bluetooth speaker broke almost immediately.,1,Negative,not recommend bluetooth speaker break almost immediately,0
+341,Clothing,Avoid this charger cable. It is overpriced and underperforms badly.,2,Negative,avoid charger cable overprice underperforms badly,0
+343,Office Supplies,Works perfectly and looks great. Very satisfied with this notebook.,4,Positive,work perfectly look great satisfied notebook,1
+344,Sports & Outdoors,"I really tried to make this face cream work for me, sadly it just kept giving issues.",1,Negative,really tried make face cream work sadly keep give issue,0
+345,Beauty & Personal Care,Best laptop stand I have ever bought. Customer service was also amazing.,4,Positive,best laptop stand ever buy customer service also amaze,1
+347,Sports & Outdoors,The backpack stopped functioning after two days. Totally unreliable.,1,Negative,backpack stop function two day totally unreliable,0
+348,Clothing,This notebook is terrible. It stopped working within a week.,1,Negative,notebook terrible stop work within week,0
+350,Books,I am very happy with this purchase. The dog leash is durable and easy to use.,5,Positive,happy purchase dog leash durable easy use,1
+351,Sports & Outdoors,Works perfectly and looks great. Very satisfied with this office chair.,5,Positive,work perfectly look great satisfied office chair,1
+353,Office Supplies,Not recommended. The office chair broke almost immediately.,1,Negative,not recommended office chair break almost immediately,0
+355,Books,"The earbuds works, technically, but the experience overall left a lot to be desired. <br>",1,Negative,earbuds work technically experience overall left lot desire,0
+357,Mobile Accessories,"My family loves this laptop stand. It is sturdy, reliable, and stylish.",5,Positive,family love laptop stand sturdy reliable stylish,1
+358,Pet Supplies,Five stars! This blender is fantastic and exactly what I needed.,5,Positive,five star blender fantastic exactly need,1
+360,Pet Supplies,"My family loves this novel. It is sturdy, reliable, and stylish.",5,Positive,family love novel sturdy reliable stylish,1
+362,Office Supplies,Poor quality control. The water bottle had defects right out of the box.,2,Negative,poor quality control water bottle defect right box,0
+363,Mobile Accessories,"Setup was a little confusing at first, however the frying pan works great once configured.",5,Positive,setup little confuse first however fry pan work great configure,1
+364,Beauty & Personal Care,Horrible experience. The t-shirt was not as described and support was rude.,1,Negative,horrible experience shirt not describe support rude,0
+365,Home & Kitchen,Horrible experience. The desk lamp was not as described and support was rude.,1,Negative,horrible experience desk lamp not describe support rude,0
+366,Home & Kitchen,"I wanted to like this backpack, the design is decent, but performance is disappointing.",1,Negative,want like backpack design decent performance disappointing,0
+367,Sports & Outdoors,Superb quality. The laptop stand feels premium and performs flawlessly.,5,Positive,superb quality laptop stand feel premium performs flawlessly,1
+368,Home & Kitchen,"I wanted to like this earbuds, the design is decent, but performance is disappointing.",2,Negative,want like earbuds design decent performance disappointing,0
+369,Electronics,"I really tried to make this running shoes work for me, sadly it just kept giving issues.!!!",1,Negative,really tried make running shoe work sadly kept give issue,0
+370,Office Supplies,The dog leash arrived damaged and the return process was a nightmare. <br> Not worth it.!!!,1,Negative,dog leash arrive damaged return process nightmare not worth,0
+372,Office Supplies,"The desk lamp is fine for everyday use, nothing fancy but it gets the job done reliably.",5,Positive,desk lamp fine everyday use nothing fancy get job do reliably,1
+373,Office Supplies,Not recommended. The novel broke almost immediately. :(,2,Negative,not recommend novel break almost immediately,0
+374,Toys & Games,"Not the cheapest running shoes out there, but the quality justifies the price.",4,Positive,not cheap run shoe quality justifies price,1
+375,Mobile Accessories,"This t-shirt is not great, it malfunctioned on the very first use. <br>",1,Negative,shirt not great malfunction first use,0
+376,Office Supplies,"Okay so I wasn't sure about this dog leash at first, but it grew on me. Works fine.",5,Positive,okay n't sure dog leash first grow work fine,1
+377,Mobile Accessories,"This is not bad at all, it is genuinely one of the best blenders I've used.",5,Positive,not bad genuinely one best blender 've use,1
+378,Books,"This earbuds is not great, it malfunctioned on the very first use.",1,Negative,earbuds not great malfunction first use,0
+379,Home & Kitchen,It's decent. Does what it says and the blender hasn't given me any trouble so far.,5,Positive,'s decent say blender n't give trouble far,1
+380,Home & Kitchen,The face cream took a while to arrive but honestly it was worth the wait.,5,Positive,face cream take arrive honestly worth wait,1
+381,Clothing,I had low expectations for this blender but it actually turned out alright. <br>,4,Positive,low expectation blender actually turn alright,1
+384,Clothing,Poor quality control. The board game had defects right out of the box. :(,1,Negative,poor quality control board game defect right box,0
+385,Beauty & Personal Care,Great value for money. The laptop stand arrived on time and works as described.,5,Positive,great value money laptop stand arrive time work describe,1
+387,Mobile Accessories,This wireless mouse is terrible. It stopped working within a week.,1,Negative,wireless mouse terrible stop work within week,0
+391,Sports & Outdoors,"This is not bad at all, it is genuinely one of the best laptop stands I've used.",5,Positive,not bad genuinely one best laptop stand 've use,1
+392,Electronics,"I really tried to make this blender work for me, sadly it just kept giving issues.",2,Negative,really tried make blender work sadly keep give issue,0
+394,Pet Supplies,Honestly surprised by how well this t-shirt holds up. No complaints after a month.,5,Positive,honestly surprise well shirt hold no complaint month,1
+396,Electronics,Packaging could be better but the dog leash itself is solid and functions as expected.,4,Positive,packaging could better dog leash solid function expect,1
+397,Mobile Accessories,Absolutely love this earbuds! Highly recommend to anyone looking for quality.,4,Positive,absolutely love earbuds highly recommend anyone look quality,1
+398,Home & Kitchen,This water bottle is terrible. It stopped working within a week.,2,Negative,water bottle terrible stop work within week,0
+399,Toys & Games,"The desk lamp is fine for everyday use, nothing fancy but it gets the job done reliably. <br>",5,Positive,desk lamp fine everyday use nothing fancy get job do reliably,1
+401,Toys & Games,Horrible experience. The frying pan was not as described and support was rude.,1,Negative,horrible experience fry pan not describe support rude,0
+404,Clothing,"Good packaging and quick delivery, too bad the frying pan itself stopped working in days. <br>",1,Negative,good packaging quick delivery bad frying pan stop work day,0
+405,Toys & Games,Absolutely love this frying pan! Highly recommend to anyone looking for quality.  ,5,Positive,absolutely love fry pan highly recommend anyone look quality,1
+406,Office Supplies,Superb quality. The frying pan feels premium and performs flawlessly.,5,Positive,superb quality fry pan feel premium performs flawlessly,1
+407,Books,Fast delivery and the backpack was exactly as pictured. Couldn't be happier.,5,Positive,fast delivery backpack exactly picture could n't happier,1
+408,Mobile Accessories,"Setup was a little confusing at first, however the notebook works great once configured.  ",4,Positive,setup little confuse first however notebook work great configure,1
+409,Toys & Games,I am very happy with this purchase. The board game is durable and easy to use.,4,Positive,happy purchase board game durable easy use,1
+410,Electronics,The bluetooth speaker looks nice on the shelf but honestly it barely works.  ,2,Negative,bluetooth speaker look nice shelf honestly barely work,0
+412,Pet Supplies,Impressive performance for the price. Would definitely buy this blender again.,4,Positive,impressive performance price would definitely buy blender,1
+415,Mobile Accessories,The phone case stopped functioning after two days. Totally unreliable. <br>,1,Negative,phone case stop function two day totally unreliable,0
+417,Office Supplies,I regret buying this blender. It is not durable and not comfortable.,1,Negative,regret buying blender not durable not comfortable,0
+419,Office Supplies,Fast delivery and the blender was exactly as pictured. Couldn't be happier.!!!,4,Positive,fast delivery blender exactly picture could n't happier,1
+420,Books,"The office chair is comfortable, well made, and worth every rupee.",5,Positive,office chair comfortable well make worth every rupee,1
+421,Beauty & Personal Care,Works perfectly and looks great. Very satisfied with this desk lamp.,4,Positive,work perfectly look great satisfied desk lamp,1
+422,Sports & Outdoors,"The charger cable is comfortable, well made, and worth every rupee.",5,Positive,charger cable comfortable well make worth every rupee,1
+423,Beauty & Personal Care,Poor quality control. The laptop stand had defects right out of the box.,2,Negative,poor quality control laptop stand defect right box,0
+424,Office Supplies,Fast delivery and the board game was exactly as pictured. Couldn't be happier.,5,Positive,fast delivery board game exactly picture could n't happier,1
+425,Home & Kitchen,The office chair arrived damaged and the return process was a nightmare. <br> Not worth it.,2,Negative,office chair arrive damaged return process nightmare not worth,0
+426,Clothing,"I really tried to make this running shoes work for me, sadly it just kept giving issues.",2,Negative,really tried make running shoe work sadly kept give issue,0
+427,Electronics,I had low expectations for this phone case but it actually turned out alright.,4,Positive,low expectation phone case actually turn alright,1
+428,Toys & Games,Absolutely love this backpack! Highly recommend to anyone looking for quality.,5,Positive,absolutely love backpack highly recommend anyone look quality,1
+429,Sports & Outdoors,Not good at all. The t-shirt feels cheap and flimsy.,2,Negative,not good shirt feel cheap flimsy,0
+430,Home & Kitchen,"It's not the worst laptop stand I've owned, but I still wouldn't buy it again.",2,Negative,'s not bad laptop stand 've own still would n't buy,0
+432,Clothing,"The phone case is comfortable, well made, and worth every rupee.",4,Positive,phone case comfortable well make worth every rupee,1
+435,Pet Supplies,This yoga mat is terrible. It stopped working within a week.,2,Negative,yoga mat terrible stop work within week,0
+437,Mobile Accessories,"It's not the worst water bottle I've owned, but I still wouldn't buy it again.",1,Negative,'s not bad water bottle 've own still would n't buy,0
+438,Beauty & Personal Care,Awful. The notebook is nowhere near as good as advertised. TERRIBLE!!!,1,Negative,awful notebook nowhere near good advertise terrible,0
+440,Electronics,This dog leash is terrible. It stopped working within a week.,1,Negative,dog leash terrible stop work within week,0
+441,Home & Kitchen,"It's not the worst t-shirt I've owned, but I still wouldn't buy it again.",1,Negative,'s not bad shirt 've own still would n't buy,0
+442,Mobile Accessories,The earbuds stopped functioning after two days. Totally unreliable.!!!,1,Negative,earbuds stop function two day totally unreliable,0
+443,Books,I am not happy with this running shoes. It is not worth the price.,1,Negative,not happy run shoe not worth price,0
+444,Mobile Accessories,I had low expectations for this water bottle but it actually turned out alright.,5,Positive,low expectation water bottle actually turn alright,1
+446,Clothing,Impressive performance for the price. Would definitely buy this backpack again.,5,Positive,impressive performance price would definitely buy backpack,1
+447,Office Supplies,Absolutely love this laptop stand! Highly recommend to anyone looking for quality.,5,Positive,absolutely love laptop stand highly recommend anyone look quality,1
+448,Beauty & Personal Care,Great value for money. The novel arrived on time and works as described.,5,Positive,great value money novel arrive time work describe,1
+449,Toys & Games,"This is not bad at all, it is genuinely one of the best board games I've used.!!!",4,Positive,not bad genuinely one best board game 've use,1
+450,Clothing,Customer support was polite enough but the yoga mat itself is just not good.,1,Negative,customer support polite enough yoga mat not good,0
+452,Beauty & Personal Care,Not good at all. The bluetooth speaker feels cheap and flimsy.,2,Negative,not good bluetooth speaker feel cheap flimsy,0
+453,Sports & Outdoors,"A bit basic looking, but the frying pan performs better than pricier alternatives I've tried.",5,Positive,bit basic look fry pan performs well pricier alternative 've try,1
+455,Beauty & Personal Care,The frying pan took a while to arrive but honestly it was worth the wait.!!!,5,Positive,fry pan take arrive honestly worth wait,1
+456,Office Supplies,Honestly surprised by how well this backpack holds up. No complaints after a month.,4,Positive,honestly surprise well backpack hold no complaint month,1
+457,Electronics,I regret buying this t-shirt. It is not durable and not comfortable.  ,1,Negative,regret buying shirt not durable not comfortable,0
+458,Toys & Games,"I wanted to like this face cream, the design is decent, but performance is disappointing. :(",1,Negative,want like face cream design decent performance disappointing,0
+459,Beauty & Personal Care,Five stars! This laptop stand is fantastic and exactly what I needed.,5,Positive,five star laptop stand fantastic exactly need,1
+460,Clothing,"Looks premium, feels cheap. The notebook just didn't hold up the way I hoped.",1,Negative,look premium feel cheap notebook n't hold way hop,0
+461,Home & Kitchen,Impressive performance for the price. Would definitely buy this frying pan again.,5,Positive,impressive performance price would definitely buy fry pan,1
+462,Office Supplies,"Okay so I wasn't sure about this board game at first, but it grew on me. Works fine.",4,Positive,okay n't sure board game first grow work fine,1
+465,Sports & Outdoors,Extremely disappointed with the build quality of this office chair.,2,Negative,extremely disappointed build quality office chair,0
+467,Mobile Accessories,Honestly surprised by how well this phone case holds up. No complaints after a month.,5,Positive,honestly surprise well phone case hold no complaint month,1
+470,Beauty & Personal Care,Avoid this t-shirt. It is overpriced and underperforms badly.!!!,1,Negative,avoid shirt overprice underperforms badly,0
+476,Clothing,Poor quality control. The office chair had defects right out of the box.,2,Negative,poor quality control office chair defect right box,0
+477,Sports & Outdoors,Horrible experience. The face cream was not as described and support was rude.,2,Negative,horrible experience face cream not describe support rude,0
+478,Clothing,The novel arrived damaged and the return process was a nightmare. <br> Not worth it.,2,Negative,novel arrive damaged return process nightmare not worth,0
+479,Books,I had low expectations for this notebook but it actually turned out alright.,4,Positive,low expectation notebook actually turn alright,1
+481,Beauty & Personal Care,The bluetooth speaker stopped functioning after two days. Totally unreliable....,1,Negative,bluetooth speaker stop function two day totally unreliable,0
+482,Mobile Accessories,I am not happy with this blender. It is not worth the price.,2,Negative,not happy blender not worth price,0
+483,Mobile Accessories,Customer support was polite enough but the board game itself is just not good.,1,Negative,customer support polite enough board game not good,0
+484,Mobile Accessories,Waste of money. This novel does not work as advertised. <br>,1,Negative,waste money novel not work advertise,0
+485,Beauty & Personal Care,"Started out fine, the phone case just slowly got worse and now it's basically useless.",1,Negative,start fine phone case slowly get bad 's basically useless,0
+486,Office Supplies,Absolutely love this t-shirt! Highly recommend to anyone looking for quality.,4,Positive,absolutely love shirt highly recommend anyone look quality,1
+487,Books,I am not happy with this office chair. It is not worth the price....,1,Negative,not happy office chair not worth price,0
+489,Office Supplies,I am not happy with this charger cable. It is not worth the price.,1,Negative,not happy charger cable not worth price,0
+491,Mobile Accessories,I had low expectations for this desk lamp but it actually turned out alright.,5,Positive,low expectation desk lamp actually turn alright,1
+492,Books,"Good packaging and quick delivery, too bad the notebook itself stopped working in days.",1,Negative,good packaging quick delivery bad notebook stop work day,0
+493,Sports & Outdoors,"It's not the worst frying pan I've owned, but I still wouldn't buy it again....",1,Negative,'s not bad fry pan 've own still would n't buy,0
+495,Beauty & Personal Care,Works perfectly and looks great. Very satisfied with this phone case.,5,Positive,work perfectly look great satisfied phone case,1
+496,Office Supplies,Not good at all. The dog leash feels cheap and flimsy.,1,Negative,not good dog leash feel cheap flimsy,0
+497,Home & Kitchen,"This is not bad at all, it is genuinely one of the best water bottles I've used.",4,Positive,not bad genuinely one best water bottle 've use,1
+500,Mobile Accessories,"Excellent packaging, excellent laptop stand, excellent experience overall!!!",5,Positive,excellent packaging excellent laptop stand excellent experience overall,1
+505,Books,This bluetooth speaker exceeded my expectations. The build quality is excellent and it works perfectly.,4,Positive,bluetooth speaker exceed expectation build quality excellent work perfectly,1
+507,Office Supplies,"I wanted to like this dog leash, the design is decent, but performance is disappointing.",1,Negative,want like dog leash design decent performance disappointing,0
+512,Electronics,"Expected more for this price honestly, the desk lamp feels like a downgrade from older models.",1,Negative,expect price honestly desk lamp feel like downgrade older model,0
+516,Toys & Games,"Not the cheapest notebook out there, but the quality justifies the price.",5,Positive,not cheap notebook quality justifies price,1
+517,Sports & Outdoors,The desk lamp arrived damaged and the return process was a nightmare. <br> Not worth it.,1,Negative,desk lamp arrive damaged return process nightmare not worth,0
+518,Home & Kitchen,The dog leash stopped functioning after two days. Totally unreliable.,2,Negative,dog leash stop function two day totally unreliable,0
+519,Clothing,"Looks premium, feels cheap. The t-shirt just didn't hold up the way I hoped.",1,Negative,look premium feel cheap shirt n't hold way hop,0
+520,Electronics,Impressive performance for the price. Would definitely buy this face cream again.,5,Positive,impressive performance price would definitely buy face cream,1
+522,Toys & Games,Very disappointed. The bluetooth speaker arrived broken and customer service was unhelpful.,1,Negative,disappointed bluetooth speaker arrive broken customer service unhelpful,0
+525,Mobile Accessories,The wireless mouse looks nice on the shelf but honestly it barely works.,1,Negative,wireless mouse look nice shelf honestly barely work,0
+526,Books,Fast delivery and the laptop stand was exactly as pictured. Couldn't be happier.,5,Positive,fast delivery laptop stand exactly picture could n't happier,1
+527,Toys & Games,Extremely disappointed with the build quality of this notebook.,2,Negative,extremely disappointed build quality notebook,0
+528,Books,I am very happy with this purchase. The wireless mouse is durable and easy to use.,5,Positive,happy purchase wireless mouse durable easy use,1
+529,Clothing,Five stars! This yoga mat is fantastic and exactly what I needed.,4,Positive,five star yoga mat fantastic exactly need,1
+530,Books,Horrible experience. The face cream was not as described and support was rude. :(,1,Negative,horrible experience face cream not describe support rude,0
+534,Beauty & Personal Care,I regret buying this yoga mat. It is not durable and not comfortable.,1,Negative,regret buying yoga mat not durable not comfortable,0
+535,Books,"A bit basic looking, but the running shoes performs better than pricier alternatives I've tried.",4,Positive,bit basic look run shoe performs better pricy alternative 've try,1
+536,Sports & Outdoors,"Excellent packaging, excellent face cream, excellent experience overall!!!",5,Positive,excellent packaging excellent face cream excellent experience overall,1
+537,Beauty & Personal Care,"I really tried to make this phone case work for me, sadly it just kept giving issues. <br>",1,Negative,really tried make phone case work sadly keep give issue,0
+538,Beauty & Personal Care,I had low expectations for this running shoes but it actually turned out alright.,5,Positive,low expectation run shoe actually turn alright,1
+539,Sports & Outdoors,"Excellent packaging, excellent backpack, excellent experience overall!!!",5,Positive,excellent packaging excellent backpack excellent experience overall,1
+540,Office Supplies,Extremely disappointed with the build quality of this yoga mat.,2,Negative,extremely disappointed build quality yoga mat,0
+541,Beauty & Personal Care,Packaging could be better but the backpack itself is solid and functions as expected.,5,Positive,packaging could better backpack solid function expect,1
+542,Toys & Games,"This is not bad at all, it is genuinely one of the best bluetooth speakers I've used.",5,Positive,not bad genuinely one best bluetooth speaker 've use,1
+544,Electronics,Extremely disappointed with the build quality of this bluetooth speaker.,1,Negative,extremely disappointed build quality bluetooth speaker,0
+545,Sports & Outdoors,"This is not bad at all, it is genuinely one of the best charger cables I've used.",5,Positive,not bad genuinely one best charger cable 've use,1
+548,Mobile Accessories,Great value for money. The bluetooth speaker arrived on time and works as described.,5,Positive,great value money bluetooth speaker arrive time work describe,1
+549,Home & Kitchen,Five stars! This novel is fantastic and exactly what I needed.,5,Positive,five star novel fantastic exactly need,1
+550,Pet Supplies,The dog leash looks nice on the shelf but honestly it barely works.  ,1,Negative,dog leash look nice shelf honestly barely work,0
+551,Clothing,"This is not bad at all, it is genuinely one of the best office chairs I've used.",4,Positive,not bad genuinely one best office chair 've use,1
+553,Office Supplies,"The notebook is fine for everyday use, nothing fancy but it gets the job done reliably. <br>",5,Positive,notebook fine everyday use nothing fancy get job do reliably,1
+554,Pet Supplies,"The dog leash works, technically, but the experience overall left a lot to be desired.",1,Negative,dog leash work technically experience overall left lot desire,0
+555,Beauty & Personal Care,"The water bottle is fine for everyday use, nothing fancy but it gets the job done reliably.",4,Positive,water bottle fine everyday use nothing fancy get job do reliably,1
+556,Office Supplies,"Good packaging and quick delivery, too bad the novel itself stopped working in days.",1,Negative,good packaging quick delivery bad novel stop work day,0
+558,Electronics,Packaging could be better but the t-shirt itself is solid and functions as expected.,4,Positive,packaging could better shirt solid function expect,1
+559,Books,"Expected more for this price honestly, the notebook feels like a downgrade from older models.",2,Negative,expect price honestly notebook feel like downgrade older model,0
+560,Clothing,The backpack arrived damaged and the return process was a nightmare. <br> Not worth it.,1,Negative,backpack arrive damaged return process nightmare not worth,0
+562,Sports & Outdoors,"Not disappointed in the slightest, this desk lamp works wonderfully.",4,Positive,not disappointed slight desk lamp work wonderfully,1
+564,Mobile Accessories,Packaging could be better but the notebook itself is solid and functions as expected.,5,Positive,packaging could better notebook solid function expect,1
+565,Sports & Outdoors,Extremely disappointed with the build quality of this face cream.,2,Negative,extremely disappointed build quality face cream,0
+567,Books,"This is not bad at all, it is genuinely one of the best phone cases I've used.",5,Positive,not bad genuinely one best phone case 've use,1
+568,Clothing,Not good at all. The yoga mat feels cheap and flimsy.,1,Negative,not good yoga mat feel cheap flimsy,0
+570,Electronics,"The t-shirt works, technically, but the experience overall left a lot to be desired.",1,Negative,shirt work technically experience overall left lot desire,0
+572,Electronics,Very disappointed. The blender arrived broken and customer service was unhelpful.  ,1,Negative,disappointed blender arrive broken customer service unhelpful,0
+574,Office Supplies,I had low expectations for this face cream but it actually turned out alright.,5,Positive,low expectation face cream actually turn alright,1
+575,Clothing,"Okay so I wasn't sure about this bluetooth speaker at first, but it grew on me. Works fine.",5,Positive,okay n't sure bluetooth speaker first grow work fine,1
+576,Sports & Outdoors,Horrible experience. The face cream was not as described and support was rude.  ,2,Negative,horrible experience face cream not describe support rude,0
+577,Clothing,The board game arrived damaged and the return process was a nightmare. <br> Not worth it.,1,Negative,board game arrive damaged return process nightmare not worth,0
+581,Mobile Accessories,Five stars! This water bottle is fantastic and exactly what I needed.,5,Positive,five star water bottle fantastic exactly need,1
+582,Clothing,It's decent. Does what it says and the notebook hasn't given me any trouble so far.,4,Positive,'s decent say notebook n't give trouble far,1
+583,Toys & Games,"The laptop stand works, technically, but the experience overall left a lot to be desired.",2,Negative,laptop stand work technically experience overall left lot desire,0
+585,Clothing,"A bit basic looking, but the earbuds performs better than pricier alternatives I've tried.",5,Positive,bit basic look earbuds performs well pricier alternative 've try,1
+587,Sports & Outdoors,"Setup was a little confusing at first, however the charger cable works great once configured.",4,Positive,setup little confuse first however charger cable work great configure,1
+589,Mobile Accessories,Not recommended. The t-shirt broke almost immediately.,2,Negative,not recommend shirt break almost immediately,0
+591,Sports & Outdoors,"Not disappointed in the slightest, this face cream works wonderfully.",4,Positive,not disappointed slight face cream work wonderfully,1
+592,Beauty & Personal Care,"Not the cheapest novel out there, but the quality justifies the price.",4,Positive,not cheap novel quality justifies price,1
+595,Toys & Games,"Looks premium, feels cheap. The dog leash just didn't hold up the way I hoped.",1,Negative,look premium feel cheap dog leash n't hold way hop,0
+596,Pet Supplies,Five stars! This dog leash is fantastic and exactly what I needed.  ,5,Positive,five star dog leash fantastic exactly need,1
+599,Electronics,Packaging could be better but the laptop stand itself is solid and functions as expected.,4,Positive,packaging could better laptop stand solid function expect,1
+600,Books,"It's not the worst novel I've owned, but I still wouldn't buy it again.",1,Negative,'s not bad novel 've own still would n't buy,0
+601,Beauty & Personal Care,The laptop stand looks nice on the shelf but honestly it barely works. <br>,1,Negative,laptop stand look nice shelf honestly barely work,0
+605,Mobile Accessories,I am very happy with this purchase. The yoga mat is durable and easy to use.,5,Positive,happy purchase yoga mat durable easy use,1
+606,Office Supplies,"This is not bad at all, it is genuinely one of the best t-shirts I've used.",5,Positive,not bad genuinely one best shirt 've use,1
+609,Clothing,I had low expectations for this blender but it actually turned out alright.,4,Positive,low expectation blender actually turn alright,1
+610,Pet Supplies,Waste of money. This office chair does not work as advertised.!!!,1,Negative,waste money office chair not work advertised,0
+614,Home & Kitchen,Fast delivery and the face cream was exactly as pictured. Couldn't be happier.,5,Positive,fast delivery face cream exactly picture could n't happier,1
+615,Books,Horrible experience. The running shoes was not as described and support was rude. <br>,1,Negative,horrible experience run shoe not describe support rude,0
+616,Books,Absolutely love this frying pan! Highly recommend to anyone looking for quality. :(,5,Positive,absolutely love fry pan highly recommend anyone look quality,1
+617,Electronics,Not recommended. The blender broke almost immediately.,1,Negative,not recommend blender break almost immediately,0
+618,Toys & Games,"The charger cable is fine for everyday use, nothing fancy but it gets the job done reliably.",5,Positive,charger cable fine everyday use nothing fancy get job do reliably,1
+619,Office Supplies,"This t-shirt is not great, it malfunctioned on the very first use.!!!",1,Negative,shirt not great malfunction first use,0
+620,Sports & Outdoors,Not recommended. The desk lamp broke almost immediately. :(,1,Negative,not recommend desk lamp break almost immediately,0
+623,Pet Supplies,The desk lamp took a while to arrive but honestly it was worth the wait.,4,Positive,desk lamp take arrive honestly worth wait,1
+624,Home & Kitchen,"This is not bad at all, it is genuinely one of the best face creams I've used.",4,Positive,not bad genuinely one best face cream 've use,1
+626,Beauty & Personal Care,Packaging could be better but the bluetooth speaker itself is solid and functions as expected.,4,Positive,packaging could better bluetooth speaker solid function expect,1
+627,Beauty & Personal Care,I am not happy with this office chair. It is not worth the price.,1,Negative,not happy office chair not worth price,0
+628,Beauty & Personal Care,Works perfectly and looks great. Very satisfied with this desk lamp. <br>,4,Positive,work perfectly look great satisfied desk lamp,1
+629,Pet Supplies,The charger cable looks nice on the shelf but honestly it barely works. :(,1,Negative,charger cable look nice shelf honestly barely work,0
+630,Electronics,I had low expectations for this charger cable but it actually turned out alright.,5,Positive,low expectation charger cable actually turn alright,1
+631,Home & Kitchen,Poor quality control. The blender had defects right out of the box.,1,Negative,poor quality control blender defect right box,0
+632,Toys & Games,"I really tried to make this water bottle work for me, sadly it just kept giving issues.!!!",1,Negative,really tried make water bottle work sadly keep give issue,0
+633,Pet Supplies,Waste of money. This desk lamp does not work as advertised.,2,Negative,waste money desk lamp not work advertised,0
+634,Beauty & Personal Care,"Expected more for this price honestly, the dog leash feels like a downgrade from older models.",2,Negative,expect price honestly dog leash feel like downgrade older model,0
+637,Clothing,"Setup was a little confusing at first, however the desk lamp works great once configured.",5,Positive,setup little confuse first however desk lamp work great configure,1
+638,Books,"A bit basic looking, but the t-shirt performs better than pricier alternatives I've tried.",5,Positive,bit basic look shirt performs well pricier alternative 've try,1
+640,Office Supplies,"The t-shirt is fine for everyday use, nothing fancy but it gets the job done reliably.",5,Positive,shirt fine everyday use nothing fancy get job do reliably,1
+641,Office Supplies,Not recommended. The earbuds broke almost immediately.,1,Negative,not recommend earbuds break almost immediately,0
+642,Electronics,Impressive performance for the price. Would definitely buy this earbuds again.,5,Positive,impressive performance price would definitely buy earbuds,1
+643,Pet Supplies,Superb quality. The bluetooth speaker feels premium and performs flawlessly.,5,Positive,superb quality bluetooth speaker feel premium performs flawlessly,1
+644,Clothing,"The novel works, technically, but the experience overall left a lot to be desired. <br>",1,Negative,novel work technically experience overall left lot desire,0
+646,Sports & Outdoors,Avoid this wireless mouse. It is overpriced and underperforms badly.,1,Negative,avoid wireless mouse overprice underperforms badly,0
+647,Mobile Accessories,"Looks premium, feels cheap. The frying pan just didn't hold up the way I hoped.",2,Negative,look premium feel cheap frying pan n't hold way hop,0
+649,Sports & Outdoors,"This is not bad at all, it is genuinely one of the best novels I've used.",4,Positive,not bad genuinely one best novel 've use,1
+656,Pet Supplies,"It's not the worst yoga mat I've owned, but I still wouldn't buy it again.",2,Negative,'s not bad yoga mat 've own still would n't buy,0
+659,Books,Fast delivery and the charger cable was exactly as pictured. Couldn't be happier.,4,Positive,fast delivery charger cable exactly picture could n't happier,1
+660,Clothing,I regret buying this blender. It is not durable and not comfortable.!!!,1,Negative,regret buying blender not durable not comfortable,0
+661,Electronics,"Expected more for this price honestly, the bluetooth speaker feels like a downgrade from older models.",1,Negative,expect price honestly bluetooth speaker feel like downgrade older model,0
+662,Toys & Games,Poor quality control. The board game had defects right out of the box.,1,Negative,poor quality control board game defect right box,0
+663,Books,Customer support was polite enough but the laptop stand itself is just not good.,2,Negative,customer support polite enough laptop stand not good,0
+665,Home & Kitchen,Superb quality. The notebook feels premium and performs flawlessly.,4,Positive,superb quality notebook feel premium performs flawlessly,1
+667,Home & Kitchen,The wireless mouse took a while to arrive but honestly it was worth the wait.!!!,5,Positive,wireless mouse take arrive honestly worth wait,1
+668,Home & Kitchen,"Not disappointed in the slightest, this yoga mat works wonderfully.",5,Positive,not disappointed slight yoga mat work wonderfully,1
+670,Books,Superb quality. The board game feels premium and performs flawlessly.,5,Positive,superb quality board game feel premium performs flawlessly,1
+671,Mobile Accessories,The bluetooth speaker stopped functioning after two days. Totally unreliable.,1,Negative,bluetooth speaker stop function two day totally unreliable,0
+672,Beauty & Personal Care,Fast delivery and the frying pan was exactly as pictured. Couldn't be happier. <br>,5,Positive,fast delivery fry pan exactly picture could n't happier,1
+673,Toys & Games,The phone case looks nice on the shelf but honestly it barely works.,2,Negative,phone case look nice shelf honestly barely work,0
+674,Books,The running shoes looks nice on the shelf but honestly it barely works.,1,Negative,run shoe look nice shelf honestly barely work,0
+676,Office Supplies,"The board game works, technically, but the experience overall left a lot to be desired. <br>",2,Negative,board game work technically experience overall left lot desire,0
+678,Pet Supplies,Avoid this frying pan. It is overpriced and underperforms badly.,2,Negative,avoid fry pan overprice underperforms badly,0
+679,Electronics,It's decent. Does what it says and the board game hasn't given me any trouble so far.,5,Positive,'s decent say board game n't give trouble far,1
+680,Beauty & Personal Care,I had low expectations for this dog leash but it actually turned out alright.,4,Positive,low expectation dog leash actually turn alright,1
+682,Office Supplies,"This is not bad at all, it is genuinely one of the best notebooks I've used.",5,Positive,not bad genuinely one best notebook 've use,1
+684,Beauty & Personal Care,"A bit basic looking, but the laptop stand performs better than pricier alternatives I've tried.",4,Positive,bit basic look laptop stand performs well pricier alternative 've try,1
+685,Home & Kitchen,"Looks premium, feels cheap. The desk lamp just didn't hold up the way I hoped.  ",1,Negative,look premium feel cheap desk lamp n't hold way hop,0
+689,Sports & Outdoors,"Started out fine, the novel just slowly got worse and now it's basically useless.",2,Negative,start fine novel slowly get bad 's basically useless,0
+690,Books,"I wanted to like this frying pan, the design is decent, but performance is disappointing.",1,Negative,want like fry pan design decent performance disappointing,0
+692,Electronics,Waste of money. This novel does not work as advertised.,1,Negative,waste money novel not work advertise,0
+693,Pet Supplies,"Okay so I wasn't sure about this frying pan at first, but it grew on me. Works fine.",5,Positive,okay n't sure fry pan first grow work fine,1
+694,Toys & Games,"It's not the worst novel I've owned, but I still wouldn't buy it again. :(",1,Negative,'s not bad novel 've own still would n't buy,0
+696,Beauty & Personal Care,Packaging could be better but the phone case itself is solid and functions as expected.!!!,5,Positive,packaging could better phone case solid function expect,1
+697,Clothing,The bluetooth speaker took a while to arrive but honestly it was worth the wait.,5,Positive,bluetooth speaker take arrive honestly worth wait,1
+698,Pet Supplies,Honestly surprised by how well this laptop stand holds up. No complaints after a month.,5,Positive,honestly surprise well laptop stand hold no complaint month,1
+700,Sports & Outdoors,"The water bottle is comfortable, well made, and worth every rupee.",4,Positive,water bottle comfortable well make worth every rupee,1
+704,Beauty & Personal Care,"Excellent packaging, excellent backpack, excellent experience overall!!!...",4,Positive,excellent packaging excellent backpack excellent experience overall,1
+705,Clothing,It's decent. Does what it says and the running shoes hasn't given me any trouble so far.,4,Positive,'s decent say running shoe n't give trouble far,1
+706,Beauty & Personal Care,Honestly surprised by how well this notebook holds up. No complaints after a month.,5,Positive,honestly surprise well notebook hold no complaint month,1
+708,Clothing,"Not disappointed in the slightest, this face cream works wonderfully. <br>",4,Positive,not disappointed slight face cream work wonderfully,1
+709,Books,The charger cable arrived damaged and the return process was a nightmare. <br> Not worth it.,1,Negative,charger cable arrive damaged return process nightmare not worth,0
+710,Books,Great value for money. The yoga mat arrived on time and works as described.,5,Positive,great value money yoga mat arrive time work describe,1
+711,Mobile Accessories,"Okay so I wasn't sure about this running shoes at first, but it grew on me. Works fine.",5,Positive,okay n't sure run shoe first grow work fine,1
+713,Pet Supplies,The yoga mat arrived damaged and the return process was a nightmare. <br> Not worth it.,2,Negative,yoga mat arrive damaged return process nightmare not worth,0
+717,Electronics,"A bit basic looking, but the board game performs better than pricier alternatives I've tried.",5,Positive,bit basic look board game perform well pricy alternative 've try,1
+720,Books,"Good packaging and quick delivery, too bad the frying pan itself stopped working in days.",1,Negative,good packaging quick delivery bad frying pan stop work day,0
+726,Office Supplies,"The running shoes is comfortable, well made, and worth every rupee.",5,Positive,run shoe comfortable well make worth every rupee,1
+727,Electronics,"A bit basic looking, but the face cream performs better than pricier alternatives I've tried.",5,Positive,bit basic look face cream performs well pricier alternative 've try,1
+731,Electronics,"Good packaging and quick delivery, too bad the charger cable itself stopped working in days.",2,Negative,good packaging quick delivery bad charger cable stop work day,0
+732,Clothing,"Setup was a little confusing at first, however the running shoes works great once configured.",5,Positive,setup little confuse first however run shoe work great configure,1
+733,Beauty & Personal Care,"I wanted to like this bluetooth speaker, the design is decent, but performance is disappointing.",1,Negative,want like bluetooth speaker design decent performance disappointing,0
+734,Home & Kitchen,This water bottle exceeded my expectations. The build quality is excellent and it works perfectly.,4,Positive,water bottle exceed expectation build quality excellent work perfectly,1
+736,Office Supplies,Awful. The t-shirt is nowhere near as good as advertised. TERRIBLE!!! <br>,2,Negative,awful shirt nowhere near good advertise terrible,0
+737,Books,"This phone case is not great, it malfunctioned on the very first use....",1,Negative,phone case not great malfunction first use,0
+739,Pet Supplies,"Started out fine, the running shoes just slowly got worse and now it's basically useless....",2,Negative,start fine running shoe slowly get bad 's basically useless,0
+740,Beauty & Personal Care,The charger cable looks nice on the shelf but honestly it barely works.,2,Negative,charger cable look nice shelf honestly barely work,0
+744,Sports & Outdoors,The office chair stopped functioning after two days. Totally unreliable.,2,Negative,office chair stop function two day totally unreliable,0
+745,Beauty & Personal Care,"Looks premium, feels cheap. The desk lamp just didn't hold up the way I hoped.",1,Negative,look premium feel cheap desk lamp n't hold way hop,0
+752,Home & Kitchen,"It's not the worst earbuds I've owned, but I still wouldn't buy it again.",2,Negative,'s not bad earbuds 've own still would n't buy,0
+756,Books,I am very happy with this purchase. The backpack is durable and easy to use.,5,Positive,happy purchase backpack durable easy use,1
+757,Mobile Accessories,"The novel works, technically, but the experience overall left a lot to be desired.",2,Negative,novel work technically experience overall left lot desire,0
+759,Books,This office chair exceeded my expectations. The build quality is excellent and it works perfectly.,4,Positive,office chair exceed expectation build quality excellent work perfectly,1
+762,Pet Supplies,This blender exceeded my expectations. The build quality is excellent and it works perfectly.,4,Positive,blender exceed expectation build quality excellent work perfectly,1
+763,Books,"Not the cheapest bluetooth speaker out there, but the quality justifies the price.",4,Positive,not cheap bluetooth speaker quality justifies price,1
+765,Clothing,"Not disappointed in the slightest, this board game works wonderfully.",5,Positive,not disappointed slight board game work wonderfully,1
+766,Office Supplies,"Not disappointed in the slightest, this bluetooth speaker works wonderfully.",5,Positive,not disappointed slight bluetooth speaker work wonderfully,1
+767,Electronics,"Excellent packaging, excellent charger cable, excellent experience overall!!!",5,Positive,excellent packaging excellent charger cable excellent experience overall,1
+768,Toys & Games,"My family loves this face cream. It is sturdy, reliable, and stylish.",5,Positive,family love face cream sturdy reliable stylish,1
+769,Toys & Games,"The wireless mouse is fine for everyday use, nothing fancy but it gets the job done reliably.",5,Positive,wireless mouse fine everyday use nothing fancy get job do reliably,1
+770,Toys & Games,Customer support was polite enough but the backpack itself is just not good....,1,Negative,customer support polite enough backpack not good,0
+771,Sports & Outdoors,Customer support was polite enough but the water bottle itself is just not good.,2,Negative,customer support polite enough water bottle not good,0
+772,Toys & Games,"Not the cheapest desk lamp out there, but the quality justifies the price.",5,Positive,not cheap desk lamp quality justifies price,1
+773,Books,"Setup was a little confusing at first, however the novel works great once configured.",5,Positive,setup little confuse first however novel work great configure,1
+776,Home & Kitchen,"Not the cheapest board game out there, but the quality justifies the price.",4,Positive,not cheap board game quality justifies price,1
+777,Mobile Accessories,Not good at all. The novel feels cheap and flimsy.,1,Negative,not good novel feel cheap flimsy,0
+778,Sports & Outdoors,Packaging could be better but the office chair itself is solid and functions as expected.,4,Positive,packaging could better office chair solid function expect,1
+779,Books,Impressive performance for the price. Would definitely buy this water bottle again.,5,Positive,impressive performance price would definitely buy water bottle,1
+782,Toys & Games,"I wanted to like this office chair, the design is decent, but performance is disappointing.",1,Negative,want like office chair design decent performance disappointing,0
+783,Beauty & Personal Care,"Expected more for this price honestly, the blender feels like a downgrade from older models. <br>",2,Negative,expect price honestly blender feel like downgrade older model,0
+784,Beauty & Personal Care,"Good packaging and quick delivery, too bad the bluetooth speaker itself stopped working in days.",1,Negative,good packaging quick delivery bad bluetooth speaker stop work day,0
+785,Pet Supplies,"Okay so I wasn't sure about this office chair at first, but it grew on me. Works fine....",5,Positive,okay n't sure office chair first grow work fine,1
+786,Beauty & Personal Care,Poor quality control. The wireless mouse had defects right out of the box.,1,Negative,poor quality control wireless mouse defect right box,0
+787,Toys & Games,Not recommended. The notebook broke almost immediately. :(,2,Negative,not recommend notebook break almost immediately,0
+788,Books,"The bluetooth speaker is comfortable, well made, and worth every rupee.",5,Positive,bluetooth speaker comfortable well make worth every rupee,1
+789,Pet Supplies,Fast delivery and the running shoes was exactly as pictured. Couldn't be happier.  ,5,Positive,fast delivery run shoe exactly picture could n't happier,1
+790,Home & Kitchen,Customer support was polite enough but the desk lamp itself is just not good.,1,Negative,customer support polite enough desk lamp not good,0
+791,Home & Kitchen,Five stars! This board game is fantastic and exactly what I needed.,4,Positive,five star board game fantastic exactly need,1
+792,Pet Supplies,"Started out fine, the running shoes just slowly got worse and now it's basically useless.",1,Negative,start fine running shoe slowly get bad 's basically useless,0
+793,Sports & Outdoors,Superb quality. The charger cable feels premium and performs flawlessly....,5,Positive,superb quality charger cable feel premium performs flawlessly,1
+795,Electronics,Impressive performance for the price. Would definitely buy this board game again.,4,Positive,impressive performance price would definitely buy board game,1
+797,Books,Avoid this phone case. It is overpriced and underperforms badly.,2,Negative,avoid phone case overprice underperforms badly,0
+800,Mobile Accessories,"The charger cable works, technically, but the experience overall left a lot to be desired.!!!",2,Negative,charger cable work technically experience overall left lot desire,0
+801,Toys & Games,I am very happy with this purchase. The running shoes is durable and easy to use.,5,Positive,happy purchase run shoe durable easy use,1
+802,Books,Poor quality control. The frying pan had defects right out of the box.,1,Negative,poor quality control fry pan defect right box,0
+803,Sports & Outdoors,Packaging could be better but the notebook itself is solid and functions as expected.  ,5,Positive,packaging could better notebook solid function expect,1
+805,Pet Supplies,The notebook looks nice on the shelf but honestly it barely works.,1,Negative,notebook look nice shelf honestly barely work,0
+807,Office Supplies,Horrible experience. The office chair was not as described and support was rude.,1,Negative,horrible experience office chair not describe support rude,0
+808,Beauty & Personal Care,Best desk lamp I have ever bought. Customer service was also amazing.,5,Positive,best desk lamp ever buy customer service also amaze,1
+809,Pet Supplies,"Expected more for this price honestly, the board game feels like a downgrade from older models.",2,Negative,expect price honestly board game feel like downgrade older model,0
+811,Pet Supplies,"Excellent packaging, excellent water bottle, excellent experience overall!!!...",5,Positive,excellent packaging excellent water bottle excellent experience overall,1
+815,Clothing,Horrible experience. The running shoes was not as described and support was rude.,1,Negative,horrible experience run shoe not describe support rude,0
+816,Mobile Accessories,Great value for money. The water bottle arrived on time and works as described.,5,Positive,great value money water bottle arrive time work describe,1
+819,Sports & Outdoors,I am very happy with this purchase. The office chair is durable and easy to use.,5,Positive,happy purchase office chair durable easy use,1
+820,Beauty & Personal Care,Extremely disappointed with the build quality of this running shoes.,1,Negative,extremely disappointed build quality run shoe,0
+822,Electronics,"A bit basic looking, but the novel performs better than pricier alternatives I've tried.",4,Positive,bit basic look novel performs well pricier alternative 've try,1
+823,Toys & Games,The frying pan arrived damaged and the return process was a nightmare. <br> Not worth it.,2,Negative,fry pan arrive damaged return process nightmare not worth,0
+825,Office Supplies,"The board game works, technically, but the experience overall left a lot to be desired.",1,Negative,board game work technically experience overall left lot desire,0
+827,Office Supplies,"A bit basic looking, but the backpack performs better than pricier alternatives I've tried.",4,Positive,bit basic look backpack performs well pricier alternative 've try,1
+828,Books,"A bit basic looking, but the office chair performs better than pricier alternatives I've tried. <br>",5,Positive,bit basic look office chair performs well pricier alternative 've try,1
+830,Clothing,Works perfectly and looks great. Very satisfied with this backpack....,4,Positive,work perfectly look great satisfied backpack,1
+832,Sports & Outdoors,"A bit basic looking, but the dog leash performs better than pricier alternatives I've tried....",5,Positive,bit basic look dog leash performs well pricier alternative 've try,1

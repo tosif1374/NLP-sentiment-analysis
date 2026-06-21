@@ -1,0 +1,26 @@
+{
+  "MultinomialNB": {
+    "model": "MultinomialNB (Held-Out Unseen Set)",
+    "accuracy": 0.6363636363636364,
+    "precision": 0.625,
+    "recall": 0.6818181818181818,
+    "f1": 0.6521739130434783,
+    "roc_auc": 0.7603305785123967
+  },
+  "ComplementNB": {
+    "model": "ComplementNB (Held-Out Unseen Set)",
+    "accuracy": 0.6590909090909091,
+    "precision": 0.6521739130434783,
+    "recall": 0.6818181818181818,
+    "f1": 0.6666666666666666,
+    "roc_auc": 0.7603305785123967
+  },
+  "LinearSVC": {
+    "model": "LinearSVC (Held-Out Unseen Set)",
+    "accuracy": 0.6590909090909091,
+    "precision": 0.6296296296296297,
+    "recall": 0.7727272727272727,
+    "f1": 0.6938775510204082,
+    "roc_auc": 0.8202479338842975
+  }
+}
